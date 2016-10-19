@@ -8,7 +8,7 @@
 
 ![](http://i.imgur.com/MbQABJY.png)
 
-### Enter the information exactly including any spaces (or just paste). Also you don't have to use a period for the file extension unless you want
+### Enter the information exactly including any spaces (or just paste). Also you don't have to use a period for the file extension unless you want. Also if nothing is entered here it defaults to .txt.
 
 ![](http://i.imgur.com/FEJEalC.png)
 
