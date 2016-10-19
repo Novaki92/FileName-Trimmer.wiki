@@ -1,4 +1,4 @@
-#### This wiki is meant to be used as a brief tutorial.
+#This wiki is meant to be used as a brief tutorial.
 
 ### Notice the file names
 
