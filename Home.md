@@ -1,8 +1,7 @@
-#This wiki is meant to be used as a brief tutorial.
+#This wiki is meant to be used as a brief tutorial. Right click and open images in new tab to expand if you would like more detail.
 
 ### Notice the file names
 
-<img src="http://i.imgur.com/IDlpuXP.png" width="1920">
 ![](http://i.imgur.com/IDlpuXP.png)
 
 ### Check the properties for easy copy paste
