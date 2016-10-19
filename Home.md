@@ -9,7 +9,9 @@ Check the properties for easy copy paste
 
 ![](http://i.imgur.com/MbQABJY.png)
 
-Enter the information exactly including spaces or just paste
+Enter the information exactly including any spaces (or just paste)
+
+Also you don't have to use a period for the file extension unless you want
 
 ![](http://i.imgur.com/FEJEalC.png)
 
@@ -17,7 +19,9 @@ Bingo
 
 ![](http://i.imgur.com/M8bq7HX.png)
 
-Sometimes an error will happen depending on the way the torrent creator made the folder
+Sometimes an error will happen depending on the way the torrent creator made the folder and used spaces
+
+This could potentially make your file unplayable 
 
 ![](http://i.imgur.com/GBpNptI.png)
 
