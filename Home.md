@@ -1,4 +1,5 @@
 Welcome to the FileName-Trimmer wiki!
+This is meant to be used as a brief tutorial.
 
 Notice the file names 
 
