@@ -2,6 +2,7 @@
 
 ### Notice the file names
 
+<img src="http://i.imgur.com/IDlpuXP.png" width="48">
 ![](http://i.imgur.com/IDlpuXP.png)
 
 ### Check the properties for easy copy paste
