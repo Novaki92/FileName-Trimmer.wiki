@@ -2,7 +2,7 @@ Welcome to the FileName-Trimmer wiki!
 
 Notice the file names 
 
-![](http://imgur.com/Xgi55iN)
+![](http://imgur.com/IDlpuXP)
 
 Check the properties for easy copy paste
 
