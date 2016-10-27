@@ -16,7 +16,7 @@
 
 ![](http://i.imgur.com/M8bq7HX.png)
 
-### Sometimes an error will happen depending on the way the torrent creator made the files and used spaces. This could potentially make your file unplayable
+### In the case that something went wrong (it shouldn't) this could potentially make your file unplayable
 
 ![](http://i.imgur.com/GBpNptI.png)
 
